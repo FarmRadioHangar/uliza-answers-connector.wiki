@@ -2,6 +2,7 @@ To avoid encoding incompatibility issues, please use either mp3 or wav audio. 5E
 
 ### MP3
 
++-----------------------+------------+
 | Overall bit rate mode | Constant   |
 | Overall bit rate      | 16 Kbps    |
 | Format                | MPEG Audio |
