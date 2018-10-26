@@ -2,7 +2,7 @@ To avoid encoding incompatibility issues, please use either mp3 or wav audio. 5E
 
 ### MP3
 
-+-----------------------+------------+
+|-----------------------|------------|
 | Overall bit rate mode | Constant   |
 | Overall bit rate      | 16 Kbps    |
 | Format                | MPEG Audio |
@@ -13,6 +13,7 @@ To avoid encoding incompatibility issues, please use either mp3 or wav audio. 5E
 | Channels              | 1 channel  |
 | Sampling rate         | 16.0 KHz   |
 | Compression mode      | Lossy      |
+|-----------------------|------------|
 
 ### WAV
 
